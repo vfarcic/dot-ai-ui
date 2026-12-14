@@ -55,7 +55,7 @@
   "overrides": {
     "basic-ftp": "^6.2.1",
     "body-parser": "^2.3.0",
-    "glob": "^14.0.2",
+    "glob": "^15.0.0",
     "js-yaml": {
       "argparse": "^2.0.1"
     },
